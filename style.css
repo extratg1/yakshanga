@@ -1,57 +1,41 @@
-:root {
-    color-scheme: dark;
-    --background: #000000;
-    --text: #f2f2f2;
-    --border: #303030;
-}
-
-* { box-sizing: border-box; }
-
 body {
     font-family: Verdana, Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    background: #000000;
-    color: var(--text);
-    line-height: 1.6;
+    margin: 40;
+    padding: 60;
 }
 
 .icon-button {
-    background-image: url('8.jpg');
-    width: 20px;
-    height: 20px;
+  background-image: url('8.jpg');
+  width: 20px;
+  height: 20px;
 }
 
 header {
-    background-color: #000000;
-    color: #ffffff;
-    padding: 18px 24px;
-    border-bottom: 1px solid var(--border);
+    background-color: #168563;
+    color: #75cdd9;
+    padding: 12px;
 }
 
-h1, h2, h3 { color: #ffffff; }
-
-h2 { text-align: center; padding: 10px; }
+h2 {
+    text-align: center;
+    padding: 10px;
+}
 
 h3 {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-size: 20px;
 }
 
-p { padding: 10px; }
-
-main {
-    background: #000000;
-    color: var(--text);
-    padding: 18px 24px;
+p {
+    padding: 10px;
+}
+nav ul {
+    list-style-type: none;
 }
 
-nav ul { list-style-type: none; padding-left: 0; }
-
 nav ul li {
-    display: inline-block;
+    display: inline;
     margin-right: 25px;
-    margin-bottom: 6px;
 }
 
 nav ul li a {
@@ -59,49 +43,30 @@ nav ul li a {
     color: #ffffff;
 }
 
-nav ul li a:hover, nav ul li a:focus {
-    color: #bdbdbd;
-    text-decoration: underline;
-}
-
-a { color: #d0d0d0; }
-
 footer {
-    background-color: #000000;
-    color: #bdbdbd;
+    background-color: #5cb799;
+    color: #000000;
     text-align: center;
     padding: 12px;
-    border-top: 1px solid var(--border);
 }
-
-footer p { margin: 0; }
 
 .gallery {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 12px;
 }
 
 .gallery img {
     width: 80%;
-    margin: 12px;
+    margin: 12px; 
 }
 
-table, .main table {
+table,
+.main table{
     border-collapse: collapse;
-    margin: 20px auto;
-    color: var(--text);
+    margin: 20px;
 }
 
-td, th {
-    border: 1px solid var(--border);
-    padding: 10px;
-}
-
-th { background: #111111; }
-
-::selection {
-    background: #444444;
-    color: #ffffff;
+td, th{
+    border: 1px colid#411052;
 }
